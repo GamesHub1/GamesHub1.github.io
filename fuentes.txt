@@ -1,0 +1,9 @@
+OptiHub · Créditos visuales
+Las ilustraciones pertenecen a sus respectivos titulares. Revisar las licencias de uso antes de publicar o monetizar.
+GTA V — https://media.public.gr/reusable/landing-pages/20260323-grand-theft-auto-6/16x9-hd-era-gta5-v2.jpg
+Fortnite — https://images.hdqwalls.com/download/fortnite-battle-royale-chapter-5-season-3-wrecked-fj-1600x1200.jpg
+One-armed cook — https://images.steamusercontent.com/ugc/17197978097596458252/29281605A27437BAEDCAD211FF847C451EA169A4/?ima=fit&imcolor=%23000000&impolicy=Letterbox&imw=1024&letterbox=false
+F1 2012 — https://www.igcd.net/images/047/163.jpg
+Resto del catálogo — imágenes de Steam, https://cdn.cloudflare.steamstatic.com/steam/apps/{id}/library_hero.jpg (ID en el nombre de cada archivo).
+Tipografías Inter, Barlow Condensed y Space Grotesk — licencias en fonts/.
+Iconos Lucide — licencia en lucide-LICENSE.txt.

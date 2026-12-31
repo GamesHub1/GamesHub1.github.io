@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0d10"><title>OptiHub — Optimización de juegos para PC</title><meta name="description" content="Explorá las guías de rendimiento de OptiHub. Ajustá los gráficos de tus juegos de PC y compará los FPS de tu equipo."><link rel="stylesheet" href="style.css?v=3"><script defer src="icons.js"></script><script defer src="recipient.js"></script><script defer src="app.js?v=4"></script></head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#inicio" aria-label="OptiHub inicio"><span class="mark"></span>Opti<b>Hub</b></a>
+<nav id="nav"><a href="#inicio" class="active">Inicio</a><a href="#juegos">Juegos</a><button data-open="tools">Herramientas</button><button data-open="support">Soporte</button></nav>
+<div class="search"><i data-lucide="search"></i><input id="query" type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos"><kbd>/</kbd></div>
+<button class="ic" id="saved" title="Mis guardados" aria-label="Mis guardados" aria-pressed="false"><i data-lucide="bookmark"></i></button>
+<button class="ic mobile" id="menu" aria-label="Menú" aria-expanded="false"><i data-lucide="menu"></i></button>
+</div></header>
+<main id="inicio">
+<section id="hero" aria-label="Guías destacadas" aria-roledescription="carrusel">
+<div id="scene"></div>
+<div class="wrap heroInner"><div id="feature"></div>
+<div class="heroNav"><div id="dots"></div><div class="turn"><button class="ic" id="prev" aria-label="Anterior"><i data-lucide="chevron-left"></i></button><button class="ic" id="next" aria-label="Siguiente"><i data-lucide="chevron-right"></i></button></div></div></div>
+</section>
+<section id="juegos" class="wrap">
+<div class="headline"><h2 id="heading">Catálogo de juegos</h2><button class="muted" id="filters"><i data-lucide="sliders-horizontal"></i>Filtros</button></div>
+<div class="tabs" id="tabs"></div><div id="summary" aria-live="polite"></div><div id="cards"></div><button id="more" class="muted">Ver más juegos</button>
+</section>
+<section class="wrap lower"><article><i data-lucide="gauge"></i><div><h3>Comparador de FPS</h3><p>Medí la diferencia entre dos configuraciones.</p></div><button class="muted" data-open="tools">Comparar</button></article><article><i data-lucide="messages-square"></i><div><h3>Quejas y sugerencias</h3><p>Contanos qué podemos mejorar.</p></div><button data-open="support" class="muted">Escribir</button></article></section>
+</main><section hidden id="ficha" class="wrap"></section>
+<footer><div class="wrap"><a href="#inicio" class="brand"><span class="mark"></span>Opti<b>Hub</b></a><a href="https://www.tiktok.com/@optihub1_official" target="_blank" rel="noopener">TikTok</a><button data-open="support">Contacto</button><button data-open="about">Acerca de OptiHub</button></div></footer>
+<dialog id="pop" aria-labelledby="dialogTitle"><button id="close" class="ic" aria-label="Cerrar"><i data-lucide="x"></i></button><div id="panel"></div></dialog><div id="toast" role="status"></div>
+</body></html>
